@@ -1,0 +1,7 @@
+rg35/out/
+rg35/out_a64/
+*.o
+__pycache__/
+*.ppm
+megachess.cfg
+megachess.log
